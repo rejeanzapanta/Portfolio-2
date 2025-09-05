@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Personal Portfolio Website</title>
+  </head>
+  <body>
+
+    <header class="header">
+      <a href="#" class="logo">Portfolio</a>
+
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hi, My name is</h3>
+        <h1>Rejean Zapanta</h1>
+        <h3>and I am a <span class="multiple-text">BSIT Student</span></h3>
+        <p>
+          I am a Bachelor of Science in Information Technology student focused on enhancing my programming skills and deepening my understanding of software development. 
+          <br>I am also developing my UI/UX design abilities, with the goal of pursuing a career in UI/UX design in the future.
+        </p>
+        <div class="social-media">
+          <a href="https://www.facebook.com/jinnnnnnnnzx21/"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.instagram.com/jinzpnt"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://github.com/rejeanzapanta"><i class="fab fa-github-square"></i></a>
+          <a href="https://www.linkedin.com/in/rejean-zapanta/"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1uFag-pEUaUqpV1bn4Ya2gDgwIHl9ZsHT?usp=sharing" class="btn">Download CV</a>
+
+      </div>
+
+      <div class="home-image">
+        <img src="rejean.png" class="home-image1" alt="" />
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="rejean2.png" alt="" />
+      </div>
+      <div class="about-content">
+        <h2 class="heading">About<span> Me</span></h2>
+        <h3>Frontend & Backend Developer</h3>
+        <p>
+          I am a third year college student pursuing Bachelor of Science In Information Technology at Gordon College.
+        </p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <h2 class="heading">My <span>Projects</span></h2>
+
+      <div class="portfolio-container">
+        <div class="portfolio-box">
+          <i class="fa-solid fa-code"></i>
+          <h3>StudyLink</h3>
+          <p>
+            A cloud-based digital academic organizer. Manages study materials and schoolwork through a secure, scalable platform, replacing physical folders. 
+            It also integrates voice recognition technology for hands-free navigation and searching.
+          </p>
+          <a href="https://github.com/rejeanzapanta/StudyLink" class="btn">See More</a>
+        </div>
+
+        <div class="portfolio-box">
+          <i class="fa-solid fa-code"></i>
+          <h3>My Portfolio</h3>
+          <p>
+            This HTML, CSS, and Java Script based portfolio serves as a professional showcase of my individual skills, projects, and academic accomplishments. 
+            It includes my resume, contact information, and links to my social media profiles.
+          </p>
+          <a href="https://github.com/rejeanzapanta/Portfolio" class="btn">See More</a>
+        </div>
+
+        <div class="portfolio-box">
+          <i class="fa-solid fa-code"></i>
+          <h3>Code Catalysts Portfolio</h3>
+          <p>
+            This is a collaborative portfolio from the CodeCatalysts team, developed during our first year. 
+            It shows the details of each team member, including myself, demonstrating our collective ability to work on a shared project.
+          </p>
+          <a href="https://drive.google.com/drive/folders/10ZZud9LfS2IbG-i4kvGwQT8xdtQdebsU?usp=sharing" class="btn">See More</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span> Me!</span></h2>
+      <form action="#">
+        <div class="input-box">
+          <input type="text" placeholder="Full Name" />
+          <input type="email" placeholder="Email Address" />
+        </div>
+        <div class="input-box">
+          <input type="number" placeholder="Mobile Number" />
+          <input type="text" placeholder="Email Subject" />
+        </div>
+        <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+        <input type="submit" value="Send Message" class="btn" />
+      </form>
+    </section>
+
+
+    <footer class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2025 by Rejean Zapanta | All Rights Reserved.</p>
+      </div>
+      <div class="footer-iconTop">
+        <a href="#home"><i class="fa-solid fa-angle-up"></i></a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  </body>
+</html>
